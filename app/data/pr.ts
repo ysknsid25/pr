@@ -1,6 +1,6 @@
 // Auto-generated PR data
-// Last updated: 2026-11-28T00:05:33.650Z
-// Total PRs: 275
+// Last updated: 2026-11-29T00:05:36.114Z
+// Total PRs: 276
 
 export interface PRItem {
   organizationAvatar: string | null
@@ -24,9 +24,22 @@ export interface PRData {
 }
 
 export const prData: PRData = {
-  "lastUpdated": "2026-11-28T00:05:33.650Z",
-  "totalCount": 275,
+  "lastUpdated": "2026-11-29T00:05:36.114Z",
+  "totalCount": 276,
   "pullRequests": [
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "eslint-plugin-react",
+      "title": "chore: update pnpm to 12.21.0",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "createdAt": "2026-11-28T08:35:14Z",
+      "mergedAt": null,
+      "number": 15,
+      "url": "https://github.com/ouka-lab/eslint-plugin-react/pull/15"
+    },
     {
       "organizationAvatar": "https://avatars.githubusercontent.com/u/44870505?v=4",
       "owner": "ysknsid25",
@@ -747,11 +760,11 @@ export const prData: PRData = {
       "owner": "open-circle",
       "repository": "valibot",
       "title": "chore(dependabot): Configuration to separate Dependabot PRs for stable packages from others",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "draft": false,
       "createdAt": "2026-09-23T01:45:03Z",
-      "mergedAt": null,
+      "mergedAt": "2026-11-28T00:30:03Z",
       "number": 1660,
       "url": "https://github.com/open-circle/valibot/pull/1660"
     },
@@ -760,11 +773,11 @@ export const prData: PRData = {
       "owner": "open-circle",
       "repository": "valibot",
       "title": "test(brand): add case of combine multiple brands",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "draft": false,
       "createdAt": "2026-09-22T12:23:36Z",
-      "mergedAt": null,
+      "mergedAt": "2026-11-28T00:26:27Z",
       "number": 1657,
       "url": "https://github.com/open-circle/valibot/pull/1657"
     },
@@ -773,11 +786,11 @@ export const prData: PRData = {
       "owner": "open-circle",
       "repository": "valibot",
       "title": "test: Use toExtend instead of toMatchTypeOf",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "draft": false,
       "createdAt": "2026-09-21T03:27:45Z",
-      "mergedAt": null,
+      "mergedAt": "2026-11-28T00:22:33Z",
       "number": 1656,
       "url": "https://github.com/open-circle/valibot/pull/1656"
     },
@@ -799,7 +812,7 @@ export const prData: PRData = {
       "owner": "open-circle",
       "repository": "valibot",
       "title": "dependabot: Diff resulting from formatting changes in the latest version of Prettier",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "draft": false,
       "createdAt": "2026-09-20T16:13:17Z",
