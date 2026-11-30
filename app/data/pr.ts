@@ -1,6 +1,6 @@
 // Auto-generated PR data
-// Last updated: 2026-11-29T00:05:36.114Z
-// Total PRs: 276
+// Last updated: 2026-11-30T00:05:54.406Z
+// Total PRs: 283
 
 export interface PRItem {
   organizationAvatar: string | null
@@ -24,9 +24,100 @@ export interface PRData {
 }
 
 export const prData: PRData = {
-  "lastUpdated": "2026-11-29T00:05:36.114Z",
-  "totalCount": 276,
+  "lastUpdated": "2026-11-30T00:05:54.406Z",
+  "totalCount": 283,
   "pullRequests": [
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: effect",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-11-29T04:11:27Z",
+      "mergedAt": "2026-11-29T04:13:32Z",
+      "number": 146,
+      "url": "https://github.com/ouka-lab/it-icons/pull/146"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: VoidZero",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-11-29T04:09:32Z",
+      "mergedAt": "2026-11-29T04:13:31Z",
+      "number": 145,
+      "url": "https://github.com/ouka-lab/it-icons/pull/145"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: mise",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-11-29T04:08:20Z",
+      "mergedAt": "2026-11-29T04:13:30Z",
+      "number": 144,
+      "url": "https://github.com/ouka-lab/it-icons/pull/144"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: oxc",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-11-29T04:07:35Z",
+      "mergedAt": "2026-11-29T04:13:29Z",
+      "number": 143,
+      "url": "https://github.com/ouka-lab/it-icons/pull/143"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: UnJS",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-11-29T04:06:37Z",
+      "mergedAt": "2026-11-29T04:13:27Z",
+      "number": 142,
+      "url": "https://github.com/ouka-lab/it-icons/pull/142"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: VitePlus",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-11-29T04:05:00Z",
+      "mergedAt": "2026-11-29T04:13:26Z",
+      "number": 140,
+      "url": "https://github.com/ouka-lab/it-icons/pull/140"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: RS series",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-11-29T04:03:13Z",
+      "mergedAt": "2026-11-29T04:13:25Z",
+      "number": 139,
+      "url": "https://github.com/ouka-lab/it-icons/pull/139"
+    },
     {
       "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
       "owner": "ouka-lab",
