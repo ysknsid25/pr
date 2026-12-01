@@ -1,5 +1,5 @@
 // Auto-generated Orgs data
-// Last updated: 2026-11-30T00:06:00.032Z
+// Last updated: 2026-12-01T00:06:59.444Z
 
 export interface OrgData {
   owner: string

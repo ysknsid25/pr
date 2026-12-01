@@ -1,5 +1,5 @@
 // Auto-generated PR data
-// Last updated: 2026-11-30T00:05:54.406Z
+// Last updated: 2026-12-01T00:06:53.612Z
 // Total PRs: 283
 
 export interface PRItem {
@@ -24,7 +24,7 @@ export interface PRData {
 }
 
 export const prData: PRData = {
-  "lastUpdated": "2026-11-30T00:05:54.406Z",
+  "lastUpdated": "2026-12-01T00:06:53.612Z",
   "totalCount": 283,
   "pullRequests": [
     {
