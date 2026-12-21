@@ -1,5 +1,5 @@
 // Auto-generated PR data
-// Last updated: 2026-12-20T00:05:00.939Z
+// Last updated: 2026-12-21T00:05:15.394Z
 // Total PRs: 283
 
 export interface PRItem {
@@ -24,7 +24,7 @@ export interface PRData {
 }
 
 export const prData: PRData = {
-  "lastUpdated": "2026-12-20T00:05:00.939Z",
+  "lastUpdated": "2026-12-21T00:05:15.394Z",
   "totalCount": 283,
   "pullRequests": [
     {
@@ -1710,7 +1710,7 @@ export const prData: PRData = {
       "repository": "iolite",
       "title": "feature: replace DataTime func's boolean args to enum or factory",
       "state": "closed",
-      "merged": true,
+      "merged": false,
       "draft": false,
       "createdAt": "2026-05-09T08:03:05Z",
       "mergedAt": "2026-05-09T08:08:18Z",
