@@ -1,5 +1,5 @@
 // Auto-generated PR data
-// Last updated: 2026-12-23T00:05:20.488Z
+// Last updated: 2026-12-24T00:05:31.808Z
 // Total PRs: 283
 
 export interface PRItem {
@@ -24,7 +24,7 @@ export interface PRData {
 }
 
 export const prData: PRData = {
-  "lastUpdated": "2026-12-23T00:05:20.488Z",
+  "lastUpdated": "2026-12-24T00:05:31.808Z",
   "totalCount": 283,
   "pullRequests": [
     {
@@ -1059,11 +1059,11 @@ export const prData: PRData = {
       "owner": "vitest-dev",
       "repository": "eslint-plugin-vitest",
       "title": "bugfix(consistent-test-it): fixed a bug where aliases were also deleted during the fix operation",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "draft": false,
       "createdAt": "2026-08-12T13:05:33Z",
-      "mergedAt": null,
+      "mergedAt": "2026-12-23T10:46:46Z",
       "number": 953,
       "url": "https://github.com/vitest-dev/eslint-plugin-vitest/pull/953"
     },
