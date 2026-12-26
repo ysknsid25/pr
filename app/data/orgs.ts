@@ -1,5 +1,5 @@
 // Auto-generated Orgs data
-// Last updated: 2026-12-25T00:05:28.859Z
+// Last updated: 2026-12-26T00:05:14.579Z
 
 export interface OrgData {
   owner: string
@@ -11,7 +11,7 @@ export const orgsData: OrgData[] = [
   {
     "owner": "ouka-lab",
     "avatarUrl": "https://avatars.githubusercontent.com/u/130214148?v=4",
-    "count": 99
+    "count": 108
   },
   {
     "owner": "unjs",

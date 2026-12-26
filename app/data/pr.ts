@@ -1,6 +1,6 @@
 // Auto-generated PR data
-// Last updated: 2026-12-25T00:05:23.478Z
-// Total PRs: 283
+// Last updated: 2026-12-26T00:05:09.352Z
+// Total PRs: 292
 
 export interface PRItem {
   organizationAvatar: string | null
@@ -24,9 +24,126 @@ export interface PRData {
 }
 
 export const prData: PRData = {
-  "lastUpdated": "2026-12-25T00:05:23.478Z",
-  "totalCount": 283,
+  "lastUpdated": "2026-12-26T00:05:09.352Z",
+  "totalCount": 292,
   "pullRequests": [
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "eslint-plugin-hono",
+      "title": "feature(new rule): max-lines-in-handler",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:53:16Z",
+      "mergedAt": "2026-12-25T08:20:54Z",
+      "number": 109,
+      "url": "https://github.com/ouka-lab/eslint-plugin-hono/pull/109"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: ReactNative",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:08:27Z",
+      "mergedAt": "2026-12-25T07:10:23Z",
+      "number": 157,
+      "url": "https://github.com/ouka-lab/it-icons/pull/157"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: qwik",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:07:20Z",
+      "mergedAt": "2026-12-25T07:10:22Z",
+      "number": 156,
+      "url": "https://github.com/ouka-lab/it-icons/pull/156"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: preact",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:06:10Z",
+      "mergedAt": "2026-12-25T07:10:21Z",
+      "number": 155,
+      "url": "https://github.com/ouka-lab/it-icons/pull/155"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: pathpida",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:05:00Z",
+      "mergedAt": "2026-12-25T07:10:20Z",
+      "number": 154,
+      "url": "https://github.com/ouka-lab/it-icons/pull/154"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: React Query",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:03:55Z",
+      "mergedAt": "2026-12-25T07:10:19Z",
+      "number": 153,
+      "url": "https://github.com/ouka-lab/it-icons/pull/153"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: Zustand",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:02:51Z",
+      "mergedAt": "2026-12-25T07:10:19Z",
+      "number": 151,
+      "url": "https://github.com/ouka-lab/it-icons/pull/151"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "it-icons",
+      "title": "new-icon: Jotai",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T07:01:41Z",
+      "mergedAt": "2026-12-25T07:10:18Z",
+      "number": 150,
+      "url": "https://github.com/ouka-lab/it-icons/pull/150"
+    },
+    {
+      "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
+      "owner": "ouka-lab",
+      "repository": "eslint-plugin-hono",
+      "title": "feature(new rule): max-chain-num-per-app",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "createdAt": "2026-12-25T06:55:26Z",
+      "mergedAt": "2026-12-25T07:36:18Z",
+      "number": 108,
+      "url": "https://github.com/ouka-lab/eslint-plugin-hono/pull/108"
+    },
     {
       "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
       "owner": "ouka-lab",
