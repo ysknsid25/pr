@@ -1,5 +1,5 @@
 // Auto-generated PR data
-// Last updated: 2026-12-26T00:05:09.352Z
+// Last updated: 2026-12-27T00:05:46.793Z
 // Total PRs: 292
 
 export interface PRItem {
@@ -24,7 +24,7 @@ export interface PRData {
 }
 
 export const prData: PRData = {
-  "lastUpdated": "2026-12-26T00:05:09.352Z",
+  "lastUpdated": "2026-12-27T00:05:46.793Z",
   "totalCount": 292,
   "pullRequests": [
     {
@@ -239,7 +239,7 @@ export const prData: PRData = {
       "organizationAvatar": "https://avatars.githubusercontent.com/u/130214148?v=4",
       "owner": "ouka-lab",
       "repository": "eslint-plugin-react",
-      "title": "chore: update pnpm to 12.27.0",
+      "title": "chore: update pnpm to 12.29.0",
       "state": "open",
       "merged": false,
       "draft": false,
